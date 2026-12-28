@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 // this page governs the product.
 //
 // The no-advice section is written for THIS vertical's actual failure mode, which is not a // customer over-reading the marketing. It is somebody treating software output as a licensed act: // a quote, a binder, or an answer to "am I covered for this". Those are licensed activities in // every state, and getting them wrong is an E&O claim against the agency rather than against us. // Certificates get named specifically because a certificate is a statement about coverage, and an // unattended process that issues one asserting something the policy does not say is the single // most likely way this goes wrong. All of that mirrors the boundary already enforced inside the // product (the mandatory handoff question and the certificate rules collected at setup in // lib/insuranceIntake.ts, and the boundaries section of the insurance persona in apolloclaw2). // // Not reviewed by a lawyer, and governing law is asserted from the business address rather than // on advice. Have counsel read this before relying on it.
-const EFFECTIVE = "September 6, 2026";
+const EFFECTIVE = "December 28, 2026";
 
 const SECTIONS: LegalSection[] = [
   {
@@ -98,7 +98,7 @@ const SECTIONS: LegalSection[] = [
     blocks: [
       {
         kind: "prose",
-        text: `This site links out to Apollo Claw and to Cal.com for booking a call, and may link to other third parties. Those services are run by other people under their own terms and privacy policies, and we are not responsible for their content or their handling of your information.`,
+        text: `This site links out to Apollo Claw, where a call is booked on a calendar run by Cal.com, and may link to other third parties. Those services are run by other people under their own terms and privacy policies, and we are not responsible for their content or their handling of your information.`,
       },
     ],
   },
