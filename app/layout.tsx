@@ -38,7 +38,7 @@ const organizationSchema = {
       url: SITE_URL,
       description:
         "AI administrative support for independent agencies, producers, service teams and wholesale desks. Renewal tracking, certificate drafting, submission assembly, side-by-side policy comparisons and claims status chasing.",
-      telephone: "(917) 363-5487",
+      telephone: "516-814-9976",
       address: {
         "@type": "PostalAddress",
         streetAddress: "69 Roslyn Road",
