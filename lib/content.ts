@@ -139,8 +139,4 @@ export const FAQS = [
     q: "Does it replace my CSR?",
     a: "It replaces the part of their day nobody was hired for: retyping the same certificate, chasing the same adjuster, re-assembling the same submission. Most agencies find the same team handles a meaningfully bigger book rather than the team getting smaller.",
   },
-  {
-    q: "What does it cost?",
-    a: "It depends on your management system, your volume and your compliance requirements. Book a discovery call and we will scope it with you.",
-  },
 ];

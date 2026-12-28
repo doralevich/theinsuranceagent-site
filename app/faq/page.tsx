@@ -10,13 +10,11 @@ import { SITE_URL, breadcrumb, pageMeta } from "@/lib/site";
 export const metadata: Metadata = pageMeta({
   title: "Frequently Asked Questions",
   description:
-    "Management system compatibility, setup time, certificates and E&O exposure, client data, cost, and where The Insurance Agent stops and a licensed person takes over.",
+    "Management system compatibility, certificates and E&O exposure, client data, and where The Insurance Agent stops and a licensed person takes over.",
   path: "/faq",
   keywords: [
     "insurance AI FAQ",
-    "insurance agency AI cost",
     "agency management system AI compatibility",
-    "AI agent setup time",
   ],
 });
 
